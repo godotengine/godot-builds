@@ -1,0 +1,142 @@
+{
+    "name": "4.8-rc2",
+    "version": "4.8",
+    "status": "rc2",
+    "release_date": 1796398573,
+    "git_reference": "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1",
+
+    "files": [
+        {
+            "filename": "godot-4.8-rc2.tar.xz",
+            "checksum": "363a673aff2f0fb3b0218a46f98563b97adadaba12239c4f4cb4dded3defd9d8d1d00edf3d06c83d22214a75806d0997195e8ffbe4be872ba8f91fe1203e7bb3"
+        },
+        {
+            "filename": "godot-4.8-rc2.tar.xz.sha256",
+            "checksum": "814b02c7c0f0b8046db549367963fcd6f44762e6e1107a0d2e60f0a6390dadd4ce8e3a67602fdaf19e26506af1fd41f1dd97b020eae52354be8f7d3c9958ffe3"
+        },
+        {
+            "filename": "godot-lib.4.8.rc2.template_release.aar",
+            "checksum": "a4be7ef9d4d39c171473c9aa98c9d66a5af5201f1b9d294a6ea8188219ff7bd203e810d49d2f22aeb49a8dd2865afefb16538f87486e9c5dfff1267af3e53cf5"
+        },
+        {
+            "filename": "godot-lib.4.8.rc2.template_release.perfetto.aar",
+            "checksum": "9ec76cb49a85f1189c3647ced505a6acea8c7fe557aad21280fae959edcf4d476f9384763d9c87fe20096fb1dc8c372199f342628b13981e82ca90ae33b39864"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_debug.perfetto.apk",
+            "checksum": "c073c3db688b7d73895d2feff2cf8567b82d4d42ed408485c3c826fde4dcfbc396fbb93b5bf0b1d192955d5caeda98574949dc388161110ecde9e99f210e38c7"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_editor.aab",
+            "checksum": "6c80e5085b5fb67f9cd5700b25d04f83053399cb3c10d9ff20ce236b158d0d690ab1cc3d3faaaa03b9e67fd55e19659afd894cbcbf333397aa19879b2d11ff85"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_editor.apk",
+            "checksum": "8f2c3a42046076c89edb35428458b82071e9efc3814a5eb64afc8d2c5453306b85f0eed610e007ac36137a12e1ed64423a109ff1f2657f02f2fd07d541841fc2"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_editor_horizonos.apk",
+            "checksum": "56e2aaf2c51c6230210b755ac64df777960e84995ae3491c4a3c5c3e0b52b15b254e0629a8916df6ae6870ebfacdd27732ab3bb3f2e0cf3dff2d22e111a65179"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_editor_picoos.apk",
+            "checksum": "3e74b27473c350087026f4d1fd75e52ce921854a62d869f0e204ccfc3cc7dcb39e46f205eae3821bd1f05e31bba7aff6aa958e23f29bb9a4e5b4b1490477b8af"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_release.perfetto.apk",
+            "checksum": "38ac187971bfc341e4bb664d783802c1523884fd737fcc1076641dd749881a334d2ad8729afa5604fab385b799cb5af1e111214e44c4346efc560ee1bf30d448"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_android_source.perfetto.zip",
+            "checksum": "e82be1b391177995158788488f5374de3650f2fcf39b1f7c3db44db7a2c30499bbb3f28c3014a60c6be8451155c2b4d900c09c497ae20499c46f43eb9d921285"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_export_templates.tpz",
+            "checksum": "2e371b880b91f8806beda708d865b25bc2e1c941abb83be2f4fda4bc4150b9e0509bcbac3aac1918d0a6504439b275a6c940e5506d6e7e6c54849ed49a973b88"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_linux.arm32.zip",
+            "checksum": "8c8693e3f2fa24d190235be8d4e115d27cc88d0ce30843c44b89dcf90893dd19e66f4b218eeefa9c4a030b4be5b94d7fc1dd0d8bb0acdea90ed99cd4d4ee4d7c"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_linux.arm64.zip",
+            "checksum": "380d76a4c3cc00a975aa15c5413ea65913d89b004aaee0e5a6d4ea242dbec52b62581b7f844643e29eedae0d9957f82150fe3ce1aa4bc47f502d8b202b7c0f0c"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_linux.x86_32.zip",
+            "checksum": "24360dc3e4092e721a47e3ba76178aec9d74d51feabe9e614b216678c9dc3688ecaf4375a5e035c6f2ef9f69492bc6ba40560b9642c665545087bde104b4eb8f"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_linux.x86_64.zip",
+            "checksum": "1f1ec6b7e20b77a9600094bf91477e1a6010f90a1db41606543ef735d54ea08f5b87573ed150836e42b8788d34fa0425fcaf60ed5e5b3aba927be945bccc4e66"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_macos.arm64.zip",
+            "checksum": "f1c23cdafb0ca7bd9e00c9ff1ef5a5fe6d8b998a87e037af0413d4d9f56bb023533a4992706e3e307eb82fb43e8a0b52656841907783bf0744daa0f1c47d4316"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_macos.x86_64.zip",
+            "checksum": "10cdd389d4ad646c17f6b6c0c80d1a3492757c00d9396d35d93c6affb96dd7889c023f5bbce846d259328aa27a20bfa4be9ea46ba50aa2c71e88da8a221e2ab8"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_web_editor.zip",
+            "checksum": "6b4e31a3f7e226937e0ed91bdc2b938139f2901deb32ae2cf1241be3127fdcfec4442fcc46001c0494467376f4c0d8b5b47c0cdc2654386b214a86e6245b9a7c"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_win32.exe.zip",
+            "checksum": "128188cd4a8db92bcd33db4a6dfc7e15b0fe92a5443a289f417752ddd51a3c312feab4b7cce9f7ba2d91f3ae624a481a868969e992e8311f03f52b4392b1f8cb"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_win64.exe.zip",
+            "checksum": "66cd5002bf5277e81594021c5e305417f1ed7653eecbf754565fafac8521e9f93a0ccb608ff0406d1abe771e1fa4e0f5c9b7c69decaa48f1c5810b3fd9cd816a"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_windows_arm64.exe.zip",
+            "checksum": "67894ccacfd085168a49bdaab7e5a88a4673636f2d4197198b50f64ad064cc28c15222dc3b550d7438cc99c8ac62f8302915e04ba8a068d0bd3c16cf07fb322a"
+        },
+        {
+            "filename": "godot-lib.4.8.rc2.mono.template_release.aar",
+            "checksum": "8dcb85a8a0c470861a4bb9abc69b7d7764ff3df8abf1d9a6aa33c7a3f94d808a509e5c73fbed1353ebf65be53a9abb883161efc316515e8a9b8e13a2baba41a4"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_export_templates.tpz",
+            "checksum": "96245d782f4935f5e03c0869f5303509a87b271612d15348ca501d27a8bc944f76bfd9fa5e618a061938c7f3b26e45f93a590d718557b56bc807d65862e5757a"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_linux_arm32.zip",
+            "checksum": "e68ad1461c63ad962e8a8c8f016139ea6363b117e1c636269b3e4a0076e7b289970f64da2f156f4899df37bf9059d187ae71a8de4e0638ee9c36d870d934cad9"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_linux_arm64.zip",
+            "checksum": "02ccd3e2bae55651cd0906ba4b8f7e420f0ff75b52cb94102bfbb65400f3db0a6c898375d5cf1ccadbd939b1e31deaacdf882b59daa46925b52a84f9205cad55"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_linux_x86_32.zip",
+            "checksum": "f5dabb5dcffc9d76ea29d16f2ee41f6b009bb0f603c837a30ea484e11adfea2e33b3a25f8defa7ae0ffc13b4925b9876949bcceefa069dc7cd6c7c10538df938"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_linux_x86_64.zip",
+            "checksum": "901ff9bd812f41ec5110b587260e91f969de132de7810b50a2c5e971696ba15aa14e3661b4f0361747f7d3488445e7f6c51cecca7848125fffa897bd9896eecb"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_macos.arm64.zip",
+            "checksum": "ccda477f1e99d98d75f3d54d8e571497724fcf7c901c35a507e2574972c51842f9d628b92b50a4bfd35e2663bf641256a05e9a5e7a9a5dca82b1e15309f987c6"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_macos.x86_64.zip",
+            "checksum": "2af5d43b18e719e4317a4709d3113594bde08278a6ea2b316e96db04160364fdd71dbc1bee2923c7a0dca60978e983987f47399f786caaebfb6fd38057b68340"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_win32.zip",
+            "checksum": "e95298b52e6e1c6fcfccbb0bdeeba753e801f52089ad2bc540a126d371f314346669686125aa9fa9568444989ec4d0fb8e3a6350fc81475678d3c8d3e49ba489"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_win64.zip",
+            "checksum": "2280e3e117d90b543322a6c85ec6e23664fccfaeb01a3bc9ff438b61e12328f494e461240e858b3ebf8aa36830a55cb741b82fa884c6ff57a0912b00d09e1f41"
+        },
+        {
+            "filename": "Godot_v4.8-rc2_mono_windows_arm64.zip",
+            "checksum": "76bd8646593165ff923806d6407614e729e028243bee7e77396cb7e21608d468aad09203567674c895b46bb3a20844dba98fbfb91c75a614fc7ca75a70b8a6bc"
+        }
+    ]
+}
