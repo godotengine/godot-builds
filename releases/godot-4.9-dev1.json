@@ -1,0 +1,142 @@
+{
+    "name": "4.9-dev1",
+    "version": "4.9",
+    "status": "dev1",
+    "release_date": 1798039311,
+    "git_reference": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+
+    "files": [
+        {
+            "filename": "godot-4.9-dev1.tar.xz",
+            "checksum": "92b425d9886f739a5093744bf3285019a773139fec27c97767168756f93085b9275040da03e018bc40c8ad4ff7620e38b9201606fbc9a374070bb52d840c1359"
+        },
+        {
+            "filename": "godot-4.9-dev1.tar.xz.sha256",
+            "checksum": "624d64776ff8829d943f832531e8c8b93a135cc9bd5d39e3d63c07b85113c2517cbb8ebfceb80b049da41cdf62f187cc01aada868e3e11531470d8fda8db7bd2"
+        },
+        {
+            "filename": "godot-lib.4.9.dev1.template_release.aar",
+            "checksum": "9d6999507beaa16f9bd40d2bd6ee95cdcf3b46cde9551488db54998b44e170312d61a448b7731c758009b1d3ae4d7b888c50aeb9bfd4eea1a715de33bdfaef32"
+        },
+        {
+            "filename": "godot-lib.4.9.dev1.template_release.perfetto.aar",
+            "checksum": "efb9ca3f165f6930aebb67c22c145cee86ed9bfcbafaaddbef16038abaf258857c01bd426da0d0622eda12e86556803664906321e812afa95691dd5b747caf0b"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_debug.perfetto.apk",
+            "checksum": "7965b3ce91519dab9a141a1fe9e98dcd678318a278a41a7fbaf3c961ecfc2cd0fc91590b3f039d1ad26d44d936d14d72f2884cf7041756cc48ab295b7df064ca"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_editor.aab",
+            "checksum": "43894a517db3c4f5630219f1a7c246fba8856dd5a03454005f0a3a3a6af280b253249c324ce01751c3a55d1449b434ed77929f32beb5f3a9f5a2e82efc9ed087"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_editor.apk",
+            "checksum": "fdbc1abe21aec9fe2c3414b1214693d883927890c7e07680042f6b8772adbe61a428a5b477a88ce909a85e8273f3634b2df537a82b42696769e0ed07bd9090f7"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_editor_horizonos.apk",
+            "checksum": "d67020e50a4822b335874702e86df5cf239919e0e1708bb2094a2865f501e90d5a6f62768941c026c59ca5de43340df718d607f32da85eb08d8f5ae691458cd4"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_editor_picoos.apk",
+            "checksum": "3bdcbaabb0184ae8609c2f5c9e01b63a3a7179de33638b616353a3b58f1c0fb3525d1abfd9ef0034fae716e0f8b4e04c3fd3f3dcd00ea06fc3f65547bc85b5d1"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_release.perfetto.apk",
+            "checksum": "29b4db7d1b321448ba5e37da24cb0f8a69e11a2f8527cafb1c49ff890d970d432ced9b048ef21c85e87e1358ea43521971b0843f4e37b88eb92127a936feaa6b"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_android_source.perfetto.zip",
+            "checksum": "9718761485fe103ed55bdf8bda6ce794e5aead96bb1131c1ab4366004d33daff24e5fcc3fe4d5fe2771f033352def7f39182cdd3d65d78cea4723bde4d47028a"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_export_templates.tpz",
+            "checksum": "2f8461ad74a3cf717be10d8a2cffa934f9fc0e654887f590928ea96f50f054fdf753b40611c8e309364f6d224048b6ed146c38663a7301b6b53fddd12d9cbb76"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_linux.arm32.zip",
+            "checksum": "c4695ee1eefcb638193a08ebde81b41ff89799070414b72f5fa1f867c312b7e1baf986982092b17e4cbe860c57da993457ccfc18fd934c9dcbb51db3e47a8a4e"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_linux.arm64.zip",
+            "checksum": "6c430b3530ff67fbc63c58f3363230da6612180a8fcd25945f3816d631042c8261de59cc2f3b1f491f83108621c1ef8fd8b8db2af701546b028e0d9f0440ba0c"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_linux.x86_32.zip",
+            "checksum": "b1af992c36175abf638435412d03cc7764892d3889cb121593421c93d03de7ce4960e36a5c72dff883e8adb1a52033f8ae3d131eb877a166660afc75fe5d7b9b"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_linux.x86_64.zip",
+            "checksum": "55d05b2edc6300a82a64ed1aecc7d5b4c06c0f67690ae6ae6e2ada2591409fb5cc05588737261fa988bca1e6ea5ffbb1cf5da75b5e7918556fb8a016a98f122d"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_macos.arm64.zip",
+            "checksum": "33820988fed512efe2060e25f18a5b83402d34247a0fa5e6a6bbbc916144c057013c1874215223d5060cbf1f60804b021ca51222027274465c0bd68025784b28"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_macos.x86_64.zip",
+            "checksum": "248e6f405913b1f3361ab1b7bd9034fe3a51ae7defd7ede2cdb59771ff5c8b7fced17a3ac19b6087b6bcf09518f01eb1006b955654b01405c95f3a52954b9692"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_web_editor.zip",
+            "checksum": "c9833a91c622b0f4bffa60b9e5e514eb6d4954b28ffe4eca5e92fa600dd5baf57090f25698a13baca9ef687593ce050d8de18aa7ec041e20fb1b2fe6942f7c8f"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_win32.exe.zip",
+            "checksum": "7f75cdc0d22663a032fd67dfa896f1a6620ccae369474a05522cb9329cbc653a1370c6635049f1c8e2dca7e2e83abcc90f11b735c54e4e211e019cb203f3cab1"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_win64.exe.zip",
+            "checksum": "0fdec706ecbf2cb46b85b4213e87cc76346f4c55137481b3754a2dddff5994c4b9144e6766c0dea1157eef059370db395364ae9d610d0b1e654c4d40a6f7c744"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_windows_arm64.exe.zip",
+            "checksum": "52442ccf571074a3a5e5ff0b91ff41b6891c6ae05acccb5c5bed3cd5052c90a8a02e7ac99b8c3f6e150b6d9ca32f9bb541c094085407ea3fce0f455ed77dc4fe"
+        },
+        {
+            "filename": "godot-lib.4.9.dev1.mono.template_release.aar",
+            "checksum": "36ce9b720ea4b76fdc424bc445c035cc6a1bca32b126915683d06b86147cd152e9047dbeab0f5f65d26c226245d4dbdeff3bfa823cfb00bba3a16f7c2af9648c"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_export_templates.tpz",
+            "checksum": "05ae58a639a3cfe22eb5257b4cc6d375bcdb840891369d978ceb22403921528108b8cbf6526a93a5d448f0c2b3e35bab5e30444985cca6989bbdc59af97ea047"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_linux_arm32.zip",
+            "checksum": "1e62f99265fd117d4921cb135ae914434d3aee91d318c9e474e0bed2ddda8d7bfad740f15101ece1970539e88b744e701596917383588175de84f4d17cd28621"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_linux_arm64.zip",
+            "checksum": "43bdb2b1bbe7e95d74e2109c8d422e88c77221f86fffc5f01725802d3a0275cf6309579787ad0c64bfd5c8032966c1145e7894e43a584015247ce40a68b9193f"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_linux_x86_32.zip",
+            "checksum": "a1de99b43efb4f58a86b148d674abd977488f15467593394a979072b43ae63192bfd630ce098b159047889891e5804ff450b29ae1b8c438636cb84837e8f956c"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_linux_x86_64.zip",
+            "checksum": "eeb9a1a458380a0337773907917a08e4bab4334c97d432a27a48362ff751b113025acd31f4d52ecd3d9490113d5e37ddaac097dc74fa098d6589a6d894651519"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_macos.arm64.zip",
+            "checksum": "9cc90712fcf87ad0e85362876891c551ba559dcf2979714952beaa558156527835fba6b1b1c2b4c7c828a5153a9955141282b447314f95c90afb7c134664d16f"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_macos.x86_64.zip",
+            "checksum": "b7886015b34a56ce9fe153cfcbd082bd309943d3d5e4f7ba390aa2fdb5055d9959f6b00367bb65c6284e17171c9ff43d9696204746c1ccd2292575e88aa44b1d"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_win32.zip",
+            "checksum": "8c97a5047019e9e539fac9f537276c428cd8d72ced4b610c78187aa46ed5c820ad83bf7793455f643535fa17d80d5f66ccd381ab7ee2226e85fb97b677c6c7a3"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_win64.zip",
+            "checksum": "7ec307aa6d55ec47aef5c24d6ab8a338d2b1cfd88ed9f2badf021abc044785737383fed0b97b7bd8297e2d073d73d5e9ba4d8cc0462ebabd2dce7973dd6cce03"
+        },
+        {
+            "filename": "Godot_v4.9-dev1_mono_windows_arm64.zip",
+            "checksum": "067adfa582a862417fa8c0739bbc0ad71a1ede9b4e42e88cbd7f6a8d0a700980111cdd29d1f965f1b721abebfdbc42557356e1bcb169a531403a546de1dffdd4"
+        }
+    ]
+}
